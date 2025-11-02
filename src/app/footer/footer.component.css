@@ -1,0 +1,9 @@
+.icon{
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    box-shadow:0 0 0 1px #ffffff;
+    i{
+    font-size: larger;
+    }
+}

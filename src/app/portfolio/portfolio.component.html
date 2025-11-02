@@ -1,0 +1,35 @@
+<section class="my-5 mt-5 pt-5 text-center">
+  <div class="container">
+    <h1 class="mt-4 text-uppercase">Portfolio Component</h1>
+    <app-shakl/>
+    <div class="row g-4 ">
+      @for (protimage of protimages; track $index) {
+       
+<div class="col-12 col-md-4 item position-relative">
+  <img
+    [src]="protimage"
+    class="w-100 rounded-2"
+    alt="Portfolio image"
+    (click)="show(protimage)">
+
+  <div class="overlay top-0   h-100 rounded-2 d-flex justify-content-center align-items-center position-absolute"
+       (click)="show(protimage)">
+      <i class="fa-solid fa-plus fa-7x text-white"></i>
+  </div>
+</div>
+
+      }
+    </div>
+  </div>
+</section>
+
+@if (isShown) {
+  <div class="fixed-top start-0 end-0 bottom-0 top-0 bg-dark bg-opacity-75 d-flex
+    justify-content-center align-items-center"
+    (click)="close()"> 
+    <div class="col-md-5" (click)="$event.stopPropagation()">
+      <img class="w-100 rounded-2" [src]="selectedImage" alt="">
+    </div>
+  </div>
+}
+

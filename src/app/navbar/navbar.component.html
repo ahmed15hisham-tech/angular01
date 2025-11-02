@@ -1,0 +1,24 @@
+
+<nav class="navbar navbar-expand-lg text-bg-dark navbar-dark  fixed-top" 
+     [class.p-2]="isScrolled"
+     [class.p-4]="!isScrolled">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-uppercase pxs" href="#">Start Framework</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-4">
+        <li class="nav-item">
+          <a class="nav-link active" routerLink="about" routerLinkActive="bg-success rounded-3 ">About</a>
+        </li>  
+        <li class="nav-item">
+          <a class="nav-link active" routerLink="portfolio" routerLinkActive="bg-success rounded-3">portfolio</a>
+        </li>  
+        <li class="nav-item">
+          <a class="nav-link active" routerLink="contact" routerLinkActive="bg-success rounded-3">Contact</a>
+        </li>  
+      </ul>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,11 @@
+
+.line {
+  width: 100px;
+  height: 4px;
+  border-radius: 2px;
+}
+
+.icon i {
+  font-size: 1.5rem;
+}
+
